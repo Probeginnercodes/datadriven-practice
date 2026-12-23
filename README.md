@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_shadow_6044), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-12-22 |
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-22 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-22 |
 
 <!-- datadriven:index:end -->
